@@ -1,0 +1,29 @@
+Book Finder
+
+A simple and elegant **Book Finder web application** that allows users to search for books using the **Open Library API**.  
+Developed for users like **Alex**, a college student who loves discovering books quickly and easily.
+
+Features
+
+- Search for books by title  
+- View book details — cover, author, and publication year  
+- Responsive grid layout with modern UI  
+- Cross-origin enabled connection with Spring Boot backend (optional)
+
+## Tech Stack
+
+### Frontend
+- **React (Vite)**
+- **Tailwind CSS**
+- **Open Library API**
+
+### Backend (Optional)
+- **Spring Boot (Java)**
+- **Maven/Gradle**
+- **Deployed on Render**
+
+### Deployment
+- **Frontend:** [Vercel](https://vercel.com)  
+- **Backend:** [Render](https://render.com)
+
+
